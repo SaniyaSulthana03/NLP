@@ -1,0 +1,10 @@
+streamlit
+nltk
+transformers
+torch
+scikit-learn
+pandas
+matplotlib
+python-docx
+sentencepiece
+
